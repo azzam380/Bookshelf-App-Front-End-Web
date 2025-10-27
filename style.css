@@ -1,0 +1,168 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+.helm { 
+    background-color: #0095ff;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.jalanan {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+
+.bengkel-input {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.bengkel-input h2 {
+    margin-bottom: 15px;
+    color: #309f00;
+}
+
+.sparepart label { 
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.sparepart input[type="text"], 
+.sparepart input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.sparepart-inline {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.sparepart-inline label {
+    margin-right: 10px;
+    font-weight: normal;
+}
+
+.tombol-gas { 
+    background-color: #fbff00;
+    color: rgb(0, 0, 0);
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.tombol-gas:hover {
+    background-color: #45a049;
+}
+
+
+.showroom { 
+    margin-top: 30px;
+}
+
+.garasi-container {
+    display: flex;
+    gap: 20px;
+}
+
+.rak-motor { 
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.rak-motor h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #d400ff;
+    padding-bottom: 10px;
+}
+
+.daftar-motor {
+    min-height: 50px;
+}
+
+
+.vespa { 
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+.vespa h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: #9000ff;
+}
+
+.vespa p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.servis { 
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.servis button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.ganti-oli { 
+    background-color: #f6008f; 
+    color: white;
+}
+
+.ban-bocor { 
+    background-color: #f44336; 
+    color: white;
+}
+
+.ganti-oli:hover { background-color: #0097a7; }
+.ban-bocor:hover { background-color: #d32f2f; }
+
+
+@media (max-width: 768px) {
+    .garasi-container {
+        flex-direction: column;
+    }
+}

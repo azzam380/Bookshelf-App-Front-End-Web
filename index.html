@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookshelf App (Motor Edition - Data TestID)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="helm">
+        <h1>Aplikasi Rak Buku (Bookshelf App)</h1>
+    </header>
+
+    <main class="jalanan">
+        
+        <section class="bengkel-input"> 
+            <h2>Masukkan Buku Baru</h2>
+            <form id="inputBook" data-testid="bookForm">
+                <div class="sparepart">
+                    <label for="inputBookTitle">Judul</label>
+                    <input id="inputBookTitle" type="text" required data-testid="bookFormTitleInput">
+                </div>
+                <div class="sparepart">
+                    <label for="inputBookAuthor">Penulis</label>
+                    <input id="inputBookAuthor" type="text" required data-testid="bookFormAuthorInput">
+                </div>
+                <div class="sparepart">
+                    <label for="inputBookYear">Tahun</label>
+                    <input id="inputBookYear" type="number" required data-testid="bookFormYearInput">
+                </div>
+                <div class="sparepart-inline">
+                    <label for="inputBookIsComplete">Selesai Dibaca</label>
+                    <input id="inputBookIsComplete" type="checkbox" data-testid="bookFormIsCompleteCheckbox">
+                </div>
+                <button id="bookSubmit" type="submit" class="tombol-gas" data-testid="bookFormSubmitButton">Masukkan ke Rak</button>
+            </form>
+        </section>
+
+        <section class="bengkel-input">
+            <h2>Cari Motor (Buku)</h2>
+            <form id="searchBook" data-testid="searchBookForm">
+                <div class="sparepart">
+                    <label for="searchBookTitle">Judul Motor</label>
+                    <input id="searchBookTitle" type="text" data-testid="searchBookFormTitleInput">
+                </div>
+                <button id="searchSubmit" type="submit" class="tombol-gas" data-testid="searchBookFormSubmitButton">Cari Motor</button>
+            </form>
+        </section>
+
+
+        <section class="showroom">
+            <div class="garasi-container">
+                <article class="rak-motor">
+                    <h2>Rak Supra (Belum Selesai Dibaca)</h2>
+                    <div id="incompleteBookshelfList" class="daftar-motor" data-testid="incompleteBookList">
+                        </div>
+                </article>
+
+                <article class="rak-motor">
+                    <h2>Rak Ninja (Selesai Dibaca)</h2>
+                    <div id="completeBookshelfList" class="daftar-motor" data-testid="completeBookList">
+                        </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
